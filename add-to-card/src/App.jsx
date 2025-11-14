@@ -38,7 +38,7 @@ function App() {
 
   return (
     <>
-      <div className="min-h-screen bg-gray-100">
+      <div className="min-h-screen bg-purple-100">
         <NavBar
           cartCount={cart.length}
           openModel={() => {
